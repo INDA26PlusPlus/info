@@ -36,3 +36,4 @@ Webbversion: [inda26plusplus.github.io/info/](https://inda26plusplus.github.io/i
 * [09-cryptography](assignments/09-cryptography)
 * [10-complexity](assignments/10-complexity) ([slides](assignments/10-complexity/slides.pdf))
 * [11-ml](assignments/11-ml)
+* [12-greedy](assignments/12-greedy) ([slides](assignments/12-greedy/slides.pdf))
