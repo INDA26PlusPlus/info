@@ -1,7 +1,7 @@
 # Uppgift 12 - Giriga algoritmer & dynamisk programmering
 
 Den här veckan ska ni lösa minst fyra problem på Kattis.
-Listan med problem finns [här](https://kth.kattis.com/courses/DD2016/plusplus24/assignments/avdnhe).
+Listan med problem finns [här](https://kth.kattis.com/courses/DD2016/plusplus26/assignments/avdnhe/).
 
 ## Lös båda dessa problem:
 
