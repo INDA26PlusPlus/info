@@ -37,3 +37,4 @@ Webbversion: [inda26plusplus.github.io/info/](https://inda26plusplus.github.io/i
 * [10-complexity](assignments/10-complexity) ([slides](assignments/10-complexity/slides.pdf))
 * [11-ml](assignments/11-ml)
 * [12-greedy](assignments/12-greedy) ([slides](assignments/12-greedy/slides.pdf))
+* [13-raytracer](assignments/13-raytracer) ([slides](assignments/13-raytracer/slides.pdf))
